@@ -13,15 +13,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3Crect%20width='40'%20height='40'%20rx='9'%20fill='%236E1628'/%3E%3Ccircle%20cx='20'%20cy='20'%20r='12'%20fill='none'%20stroke='%23E4C885'%20stroke-width='2'/%3E%3Ccircle%20cx='20'%20cy='20'%20r='5'%20fill='%23E4C885'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Forum&family=Noto+Serif+Display:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Cormorant+SC:wght@500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:radial-gradient(130% 90% at 50% 36%,#FFFDF9 0%,#F6EFE3 52%,#EADFCB 100%); --bgsolid:#F4ECDF; --on:#4A2226; --on2:#8A6526; --foilbg:linear-gradient(100deg,#4A0B18 0%,#761630 30%,#9B2C45 45%,#6E1426 62%,#520E1E 100%); --foild:linear-gradient(100deg,#6E4F1A 0%,#9A7632 22%,#C6A35C 34%,#8E6C2E 50%,#B08B45 70%,#7A5A22 100%); --foilacc:linear-gradient(100deg,#4A0B18 0%,#761630 30%,#9B2C45 45%,#6E1426 62%,#520E1E 100%); --verse:linear-gradient(90deg,#5A1020 0%,#8E2239 30%,#A8344D 50%,#8E2239 70%,#5A1020 100%); --damop:.055; --envsh:rgba(90,55,30,.38); --sheen:rgba(255,255,255,.4); --p1:#FFFEFB; --p2:#FBF4E8; --ink:#3B1B20; --ink2:#664950; --mute:#8A6E6A; --hair:rgba(150,112,44,.55); --hair2:rgba(150,112,44,.28); --acc:#6E1628; --acc2:#9A2741; --gold:#B8924C; --goldd:#86622A; --halo:rgba(176,138,69,.75); --shadow:rgba(90,55,35,.38); --glow:rgba(255,186,96,.3); --fade:rgba(244,236,223,.92); --mu1:#9A2741; --mu2:#6E1628; --mubar:#EED9A2; --cue1:#9A2741; --cue2:#6E1628; --cuetx:#F8EBD0; --cueic:#6E1628; --cuei1:#FFFCF5; --cuei2:#EEDDBC; --disc1:#9A2741; --disc2:#6E1628; --discink:#F6E3B0; --discring:rgba(232,207,146,.55); --heart:#B4485C; --medop:.1; --dam:none; --cdam:none;
 }
 :root{
-  --display:"Noto Serif Display","EB Garamond",Georgia,"Times New Roman",serif;
-  --caps:"Forum","EB Garamond",Georgia,serif;
-  --body:"EB Garamond",Georgia,"Times New Roman",serif;
+  --display:"Cormorant",Georgia,"Times New Roman",serif;
+  --caps:"Cormorant SC","Cormorant",Georgia,serif;
+  --body:"Cormorant",Georgia,"Times New Roman",serif;
   --ease:cubic-bezier(.22,.61,.36,1); --out:cubic-bezier(.16,1,.3,1); --io:cubic-bezier(.65,0,.35,1);
   --noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .22 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
@@ -352,6 +352,22 @@ h2{font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(
   .env-float{opacity:1}
 }
 </style>
+<style>
+/* ===== SHRIFT: Cormorant — og'irlik va o'lchamlar ===== */
+body{font-weight:500}
+.h-names .foil,.c-names,.f-names{font-weight:600}
+h2,.vname,.cal-m,.when strong,.bless .verse,.count-done,.prog time,.h-date .day,.cu b{font-weight:600}
+.s-pre,.c-pre,.c-date,.h-pre,.h-date .side,.h-year,.sign strong,.cu span,.cal-g .wd,.addr,.btn,.bless .lead,.f-fam,.scroll-cue{font-weight:600}
+.letter p{font-size:21px;line-height:1.55}
+body,.cu b,.h-date .day{font-variant-numeric:lining-nums}
+.h-names .foil{font-size:clamp(44px,13vw,78px)}
+.c-names{font-size:26px;font-size:8cqw}
+.f-names{font-size:clamp(33px,9.8vw,52px)}
+h2{font-size:clamp(38px,10.6vw,52px)}
+.letter h2{font-size:clamp(33px,9vw,44px)}
+.vname{font-size:clamp(36px,10.4vw,48px)}
+.bless .verse{font-size:min(38px,calc((100vw - 44px)/11.4))}
+</style>
 </head>
 <body class="locked velvet">
 
@@ -584,7 +600,7 @@ function monoSVG(tone){ const g=U("mg"), G=`url(#${g})`, V=SOLID[tone];
   <path d="M0 -79C3.4 -73.6 3.8 -68.2 0 -63.4C-3.8 -68.2 -3.4 -73.6 0 -79Z" fill="${G}"/>${curl}<g transform="scale(-1 1)">${curl}</g>
   <path d="M-21 -56C-8 -61.4 8 -61.4 21 -56" fill="none" stroke="${G}" stroke-width="1"/><path d="${star(0,-58.6,2.6,1.1)}" fill="${G}"/>
   <circle r="31" fill="none" stroke="${G}" stroke-width=".8"/><circle r="28.4" fill="none" stroke="${G}" stroke-width=".4"/>
-  <text text-anchor="middle" y="9" fill="${G}" font-family="Noto Serif Display, Georgia, serif" font-style="italic" font-weight="400"><tspan font-size="27">${I1}</tspan><tspan font-size="13" dx="1" dy="-7">&amp;</tspan><tspan font-size="27" dx="1" dy="7">${I2}</tspan></text></svg>`; }
+  <text text-anchor="middle" y="9" fill="${G}" font-family="Cormorant, Georgia, serif" font-style="italic" font-weight="400"><tspan font-size="27">${I1}</tspan><tspan font-size="13" dx="1" dy="-7">&amp;</tspan><tspan font-size="27" dx="1" dy="7">${I2}</tspan></text></svg>`; }
 /* islimi corner */
 function cornerSVG(seed,tone){ const g=U("oc"), G=`url(#${g})`;
   const half=`<path d="M17 9.5C30 3.5 44 15 58 10.5C68 7.2 76 8 79.5 13C83 18.5 78 23 74 20.5C70.6 18.3 72.4 13.8 76 15" fill="none" stroke="${G}" stroke-width="1.2" stroke-linecap="round"/>
@@ -697,7 +713,7 @@ function laceRow(p0,p1,n,inw,inset,col){ let s=""; for(let i=1;i<n;i++){ const t
 const iLine=(p0,p1,inw,k)=>`M${f2(p0[0]+inw[0]*k)} ${f2(p0[1]+inw[1]*k)}L${f2(p1[0]+inw[0]*k)} ${f2(p1[1]+inw[1]*k)}`;
 const damPat=(id,c,op)=>`<pattern id="${id}" width="40" height="52.5" patternUnits="userSpaceOnUse"><g transform="scale(.625)" opacity="${op}">${damaskMotifs(c,64,84)}</g></pattern>`;
 function buildEnvelope(){
-  const GL=E.lace, VN=SOLID[ET], NL=(WEDDING.groom+WEDDING.bride).length+3, NFS=f2(NL>17?15.5*17/NL:15.5);
+  const GL=E.lace, VN=SOLID[ET], NL=(WEDDING.groom+WEDDING.bride).length+3, NFS=f2(NL>17?17*17/NL:17);
   $("#eBack").innerHTML=`<svg viewBox="0 0 300 414" aria-hidden="true"><defs>${damPat("bkD",E.liningDam,E.liningDamOp)}
     <linearGradient id="bkS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${E.shadow}" stop-opacity=".45"/><stop offset=".4" stop-color="${E.shadow}" stop-opacity="0"/></linearGradient></defs>
     <rect width="300" height="414" rx="2" fill="${E.back}"/><rect x="5" y="4" width="290" height="250" fill="${E.lining}"/><rect x="5" y="4" width="290" height="250" fill="url(#bkD)"/><rect width="300" height="414" fill="url(#bkS)"/></svg>`;
@@ -724,8 +740,8 @@ function buildEnvelope(){
     <rect x="70" y="330" width="160" height="50" rx="25" fill="none" stroke="url(#pg)" stroke-width="1.2"/>
     <rect x="73.5" y="333.5" width="153" height="43" rx="21.5" fill="none" stroke="${GL}" stroke-opacity=".7" stroke-width=".5"/>
     <path d="${star(76,355,2.4,1,4)}${star(224,355,2.4,1,4)}" fill="url(#pg)"/>
-    <text x="150" y="357" text-anchor="middle" fill="${E.name}" font-family="Noto Serif Display, Georgia, serif" font-style="italic" font-weight="500" font-size="${NFS}">${WEDDING.groom} <tspan font-size="10" fill="${GL}">&amp;</tspan> ${WEDDING.bride}</text>
-    <text x="150" y="371" text-anchor="middle" fill="${E.date}" font-family="Forum, Georgia, serif" font-size="6.6" letter-spacing="2">${F.dots}</text>
+    <text x="150" y="357" text-anchor="middle" fill="${E.name}" font-family="Cormorant, Georgia, serif" font-style="italic" font-weight="500" font-size="${NFS}">${WEDDING.groom} <tspan font-size="10" fill="${GL}">&amp;</tspan> ${WEDDING.bride}</text>
+    <text x="150" y="371" text-anchor="middle" fill="${E.date}" font-family="Cormorant SC, Georgia, serif" font-size="6.6" letter-spacing="2">${F.dots}</text>
     <path d="M.4 .4V413.6H299.6V.4" fill="none" stroke="url(#pg)" stroke-opacity=".7" stroke-width=".8"/></svg>
     <div class="e-spray a" id="eSprayA"></div>`;
   const R0=[300,0], R1=[157,219], L0=[143,219], L1=[0,0];
@@ -765,7 +781,7 @@ function sealSVG(withText){ const s=U("s"), W=THEME.seal;
     <feComposite in="SourceGraphic" in2="d" operator="arithmetic" k1="1" result="m"/><feComposite in="m" in2="SourceAlpha" operator="in" result="mi"/>
     <feComposite in="sp" in2="SourceAlpha" operator="in" result="si"/><feComposite in="mi" in2="si" operator="arithmetic" k2="1" k3="1"/></filter>`;
   let dots=""; for(let k=0;k<36;k++){ const a=k/36*Math.PI*2; dots+=`<circle cx="${f2(Math.cos(a)*32.5)}" cy="${f2(Math.sin(a)*32.5)}" r="1"/>`; }
-  const text=withText?`<text text-anchor="middle" y="9.5" fill="${W.txt}" font-family="Noto Serif Display, Georgia, serif" font-style="italic" font-weight="500"><tspan font-size="29">${I1}</tspan><tspan font-size="14" dx=".5" dy="-8.5">&amp;</tspan><tspan font-size="29" dx=".5" dy="8.5">${I2}</tspan></text>`:"";
+  const text=withText?`<text text-anchor="middle" y="9.5" fill="${W.txt}" font-family="Cormorant, Georgia, serif" font-style="italic" font-weight="500"><tspan font-size="29">${I1}</tspan><tspan font-size="14" dx=".5" dy="-8.5">&amp;</tspan><tspan font-size="29" dx=".5" dy="8.5">${I2}</tspan></text>`:"";
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-62 -62 124 124" aria-hidden="true"><defs>
     <radialGradient id="${s}w" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="${W.w1}"/><stop offset=".42" stop-color="${W.w2}"/><stop offset=".78" stop-color="${W.w3}"/><stop offset="1" stop-color="${W.w4}"/></radialGradient>
     <radialGradient id="${s}d" cx=".5" cy=".45" r=".7"><stop offset="0" stop-color="${W.d1}"/><stop offset="1" stop-color="${W.d2}"/></radialGradient>
@@ -780,7 +796,7 @@ function sealSVG(withText){ const s=U("s"), W=THEME.seal;
     ${text}
     <ellipse cx="-20" cy="-27" rx="15" ry="6" fill="#fff" opacity=".2" transform="rotate(-38 -20 -27)" filter="url(#${s}g)"/></svg>`; }
 let sealBaked=false;
-const fontsReady=document.fonts?Promise.race([document.fonts.load('italic 500 29px "Noto Serif Display"',I1+I2+"&").catch(()=>{}),new Promise(r=>setTimeout(r,1800))]):Promise.resolve();
+const fontsReady=document.fonts?Promise.race([document.fonts.load('italic 600 31px "Cormorant"',I1+I2+"&").catch(()=>{}),new Promise(r=>setTimeout(r,1800))]):Promise.resolve();
 function bakeSeal(){
   const W=THEME.seal, host=$("#sealW"), css=host.getBoundingClientRect().width||90, S=Math.round(css*1.25*Math.min(devicePixelRatio||1,3));
   const img=new Image(); img.src="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(sealSVG(false));
@@ -790,7 +806,7 @@ function bakeSeal(){
     g.shadowColor="rgba(20,8,2,.42)"; g.shadowBlur=S*.04; g.shadowOffsetY=S*.032; g.drawImage(img,pad,pad,inner,inner);
     g.shadowColor="transparent"; g.shadowBlur=0; g.shadowOffsetY=0;
     const k=inner/124; g.save(); g.translate(S/2,S/2); g.scale(k,k);
-    const big='italic 500 29px "Noto Serif Display", Georgia, serif', small='italic 500 14px "Noto Serif Display", Georgia, serif';
+    const big='italic 600 31px "Cormorant", Georgia, serif', small='italic 600 15px "Cormorant", Georgia, serif';
     g.font=big; const w1=g.measureText(I1).width, w2=g.measureText(I2).width; g.font=small; const wa=g.measureText("&").width;
     const x0=-(w1+wa+w2+1)/2;
     const draw=(dx,dy,col)=>{ g.fillStyle=col; let x=x0+dx; g.font=big; g.fillText(I1,x,10+dy); x+=w1+.5; g.font=small; g.fillText("&",x,1.5+dy); x+=wa+.5; g.font=big; g.fillText(I2,x,10+dy); };
